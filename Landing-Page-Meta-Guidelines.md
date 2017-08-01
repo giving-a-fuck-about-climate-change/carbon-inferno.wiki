@@ -3,8 +3,8 @@ Landing Page Meta Guidelines (by Dan Walsh)
 1.	Company name in Meta Title (50 - 60 chars)
 2.	Meta description (include product name and one or two keywords)
 3.	Meta keywords (use all keywords included below, listed by weight)
-4.	Use <h1> tags for primary headline. Try to include top keyword.
-5.	Use <h2> tags for subheadlines. Try to include top keywords.
+4.	Use h1 tags for primary headline. Try to include top keyword.
+5.	Use h2 tags for subheadlines. Try to include top keywords.
 
 Keyword List
 1.	climate change chart
